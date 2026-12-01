@@ -9,7 +9,7 @@ jobs:
       fail-fast: true
       matrix:
         os: [ubuntu-latest, windows-latest]
-        php: [8.5, 8.4, 8.3, 8.2]
+        php: [8.5, 8.4, 8.3]
         laravel: [13.*, 12.*]
         stability: [prefer-lowest, prefer-stable]
         include:
@@ -18,8 +18,6 @@ jobs:
           - laravel: 13.*
             testbench: ^11.0
         exclude:
-          - laravel: 13.*
-            php: 8.2
           - laravel: 13.*
             php: 8.3
 
