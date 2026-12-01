@@ -17,10 +17,6 @@ jobs:
             testbench: ^10.8
           - laravel: 13.*
             testbench: ^11.0
-        exclude:
-          - laravel: 13.*
-            php: 8.3
-
 
     name: P${{ matrix.php }} - ${{ matrix.stability }} - ${{ matrix.os }}
 
